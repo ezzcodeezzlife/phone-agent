@@ -1,0 +1,174 @@
+agent,run,task,difficulty,solved,reported_done,state_check,seconds,model_calls,input_tokens,cached_tokens,output_tokens,api_price_usd,model_errors,step_budget
+Phone Agent,run2,ClockStopWatchRunning,easy,1,1,1,19.7,3,7370,1792,181,0.00657,0,10
+Phone Agent,run2,ClockTimerEntry,easy,1,1,1,27.8,5,13787,5376,342,0.01039,0,10
+Phone Agent,run2,MarkorDeleteAllNotes,easy,1,1,1,58.7,13,36364,21504,665,0.01926,0,14
+Phone Agent,run2,NotesRecipeIngredientCount,easy,1,1,1,25.8,5,15635,8960,241,0.00833,0,10
+Phone Agent,run2,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,34.1,7,20119,12544,319,0.0098,0,20
+Phone Agent,run2,SimpleCalendarAnyEventsOnDate,easy,1,1,1,42.3,9,27931,16128,333,0.01427,0,10
+Phone Agent,run2,SimpleCalendarDeleteEvents,easy,1,1,1,50.4,10,30468,14336,643,0.02006,0,14
+Phone Agent,run2,SimpleCalendarEventsInTimeRange,easy,1,1,1,25.9,6,17419,10752,202,0.00821,0,10
+Phone Agent,run2,SimpleCalendarFirstEventAfterStartTime,easy,1,1,1,30.1,6,17328,8960,246,0.01005,0,10
+Phone Agent,run2,SimpleCalendarNextEvent,easy,1,1,1,23.7,5,14442,8960,171,0.00679,0,10
+Phone Agent,run2,SimpleDrawProCreateDrawing,easy,0,1,0,34.2,6,16860,7168,401,0.01206,0,18
+Phone Agent,run2,SimpleSmsSendClipboardContent,easy,1,1,1,40.2,9,27678,12544,307,0.0173,0,12
+Phone Agent,run2,SystemBluetoothTurnOffVerify,easy,1,1,1,19.8,2,4862,3584,242,0.00267,0,10
+Phone Agent,run2,SystemBrightnessMaxVerify,easy,1,1,1,13.6,2,6392,3584,64,0.00331,0,10
+Phone Agent,run2,SystemWifiTurnOffVerify,easy,1,1,1,19.7,2,4991,3584,199,0.00258,0,10
+Phone Agent,run2,TasksDueOnDate,easy,1,1,1,30.0,7,20786,12544,316,0.01045,0,10
+Phone Agent,run2,CameraTakeVideo,medium,1,1,1,34.3,6,14307,7168,320,0.0091,0,10
+Phone Agent,run2,ExpenseDeleteDuplicates2,medium,1,1,1,52.6,13,41946,23296,413,0.02188,0,18
+Phone Agent,run2,FilesMoveFile,medium,0,0,0,212.3,20,73933,28672,1533,0.05436,1,20
+Phone Agent,run2,MarkorChangeNoteContent,medium,1,1,1,42.5,9,27341,12544,594,0.01839,0,12
+Phone Agent,run2,MarkorCreateNoteFromClipboard,medium,1,1,1,32.3,7,18416,12544,348,0.00824,0,14
+Phone Agent,run2,RecipeAddMultipleRecipes,medium,1,1,1,396.0,40,181076,66304,8315,0.15966,0,60
+Phone Agent,run2,RecipeDeleteDuplicateRecipes2,medium,0,0,0,104.9,23,78784,41216,1060,0.04493,0,24
+Phone Agent,run2,SimpleSmsResend,medium,1,1,1,22.2,3,8976,5376,197,0.00485,0,12
+Phone Agent,run2,SimpleSmsSendReceivedAddress,medium,0,1,0,100.7,18,61889,30464,1258,0.03924,0,18
+Phone Agent,run2,BrowserMultiply,hard,0,0,0,90.4,19,61794,34048,912,0.03401,0,22
+Phone Agent,run2,MarkorTranscribeVideo,hard,0,0,0,98.4,18,60826,28672,1046,0.03882,0,20
+Phone Agent,run2,RecipeAddMultipleRecipesFromMarkor,hard,0,0,0,253.2,58,255710,103936,2593,0.16994,0,60
+Phone Agent,run2,SimpleCalendarAddOneEvent,hard,1,1,1,104.6,20,67032,35840,1141,0.03869,0,34
+Phone Agent,run2,SportsTrackerTotalDistanceForCategoryOverInterval,hard,0,1,0,110.5,20,62145,32256,1430,0.03865,0,20
+Phone Agent,run1,ClockStopWatchRunning,easy,1,1,1,21.9,3,7370,1792,180,0.00657,0,10
+Phone Agent,run1,ClockTimerEntry,easy,1,1,1,27.7,4,10149,5376,333,0.00671,0,10
+Phone Agent,run1,MarkorDeleteAllNotes,easy,1,1,1,52.3,10,30743,14336,926,0.02175,0,14
+Phone Agent,run1,NotesRecipeIngredientCount,easy,1,1,1,27.8,5,15635,7168,239,0.01002,0,10
+Phone Agent,run1,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,36.1,8,23172,10752,345,0.01468,0,20
+Phone Agent,run1,SimpleCalendarAnyEventsOnDate,easy,0,0,0,40.8,9,29935,16128,387,0.01655,0,10
+Phone Agent,run1,SimpleCalendarDeleteEvents,easy,1,1,1,60.6,13,42906,21504,730,0.02613,0,14
+Phone Agent,run1,SimpleCalendarEventsInTimeRange,easy,1,1,1,29.8,8,26515,10752,251,0.01756,0,10
+Phone Agent,run1,SimpleCalendarFirstEventAfterStartTime,easy,1,1,1,40.5,9,29329,16128,379,0.0159,0,10
+Phone Agent,run1,SimpleCalendarNextEvent,easy,1,1,1,30.0,7,20096,12544,234,0.00935,0,10
+Phone Agent,run1,SimpleDrawProCreateDrawing,easy,0,1,0,38.2,7,19305,12544,478,0.00978,0,18
+Phone Agent,run1,SimpleSmsSendClipboardContent,easy,1,1,1,40.2,9,27261,16128,319,0.01353,0,12
+Phone Agent,run1,SystemBluetoothTurnOffVerify,easy,1,1,1,22.0,2,4861,3584,242,0.00267,0,10
+Phone Agent,run1,SystemBrightnessMaxVerify,easy,1,1,1,13.4,2,6392,3584,63,0.0033,0,10
+Phone Agent,run1,SystemWifiTurnOffVerify,easy,1,1,1,19.6,2,4991,3584,199,0.00258,0,10
+Phone Agent,run1,TasksDueOnDate,easy,0,1,0,34.3,7,21141,12544,322,0.01083,0,10
+Phone Agent,run1,CameraTakeVideo,medium,0,1,0,39.6,8,19110,12544,342,0.0089,0,10
+Phone Agent,run1,ExpenseDeleteDuplicates2,medium,1,1,1,49.0,12,38185,21504,386,0.01969,0,18
+Phone Agent,run1,FilesMoveFile,medium,0,0,0,182.8,19,61889,28672,1035,0.03983,1,20
+Phone Agent,run1,MarkorChangeNoteContent,medium,1,1,1,44.4,9,27190,16128,595,0.01484,0,12
+Phone Agent,run1,MarkorCreateNoteFromClipboard,medium,1,1,1,38.2,7,21471,10752,479,0.01365,0,14
+Phone Agent,run1,RecipeAddMultipleRecipes,medium,1,1,1,213.3,20,75297,30464,4788,0.0703,0,60
+Phone Agent,run1,RecipeDeleteDuplicateRecipes2,medium,0,0,0,725.5,11,29525,16128,519,0.0168,1,24
+Phone Agent,run1,BrowserMultiply,hard,0,0,0,121.9,20,66608,28672,1301,0.04587,0,22
+Phone Agent,run1,MarkorTranscribeVideo,hard,0,0,0,103.1,18,64102,30464,824,0.03928,0,20
+Phone Agent,run1,RecipeAddMultipleRecipesFromMarkor,hard,0,0,0,256.8,58,263400,98560,1694,0.17824,0,60
+Phone Agent,run1,SimpleCalendarAddOneEvent,hard,1,1,1,155.6,27,97710,41216,1887,0.06799,0,34
+Phone Agent,run1,SportsTrackerTotalDistanceForCategoryOverInterval,hard,1,1,1,97.7,19,70104,34048,590,0.04071,0,20
+Open-AutoGLM,run1,ClockStopWatchRunning,easy,1,1,1,17.9,4,20591,1920,141,0.01947,0,10
+Open-AutoGLM,run1,ClockTimerEntry,easy,1,1,1,64.6,7,36839,4096,288,0.03439,0,10
+Open-AutoGLM,run1,MarkorDeleteAllNotes,easy,1,1,1,49.1,10,53563,10624,410,0.04552,0,14
+Open-AutoGLM,run1,NotesRecipeIngredientCount,easy,1,1,1,28.5,6,31590,5888,221,0.0271,0,10
+Open-AutoGLM,run1,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,41.2,8,42299,6144,303,0.03798,0,20
+Open-AutoGLM,run1,SimpleCalendarAnyEventsOnDate,easy,1,1,1,83.8,3,15468,1920,119,0.01424,0,10
+Open-AutoGLM,run1,SimpleCalendarDeleteEvents,easy,1,1,1,48.2,12,65269,15232,482,0.05321,0,14
+Open-AutoGLM,run1,SimpleCalendarEventsInTimeRange,easy,1,1,1,13.0,3,15490,0,115,0.01606,0,10
+Open-AutoGLM,run1,SimpleCalendarFirstEventAfterStartTime,easy,0,1,0,20.4,5,26182,1920,218,0.02545,0,10
+Open-AutoGLM,run1,SimpleCalendarNextEvent,easy,1,1,1,17.2,4,20746,0,167,0.02158,0,10
+Open-AutoGLM,run1,SimpleDrawProCreateDrawing,easy,1,1,1,39.1,9,48295,6016,394,0.04455,0,18
+Open-AutoGLM,run1,SimpleSmsSendClipboardContent,easy,1,1,1,41.1,9,47899,8448,339,0.04157,0,12
+Open-AutoGLM,run1,SystemBluetoothTurnOffVerify,easy,1,1,1,78.7,2,10184,0,79,0.01058,0,10
+Open-AutoGLM,run1,SystemBrightnessMaxVerify,easy,0,1,0,22.0,4,20684,0,181,0.02159,0,10
+Open-AutoGLM,run1,SystemWifiTurnOffVerify,easy,1,1,1,34.1,8,42162,10112,292,0.03402,0,10
+Open-AutoGLM,run1,TasksDueOnDate,easy,1,1,1,21.9,4,20743,1920,171,0.01977,0,10
+Open-AutoGLM,run1,CameraTakeVideo,medium,1,1,1,43.7,9,47740,8192,335,0.04163,0,10
+Open-AutoGLM,run1,ExpenseDeleteDuplicates2,medium,0,0,0,86.2,18,101653,25856,794,0.08106,0,18
+Open-AutoGLM,run1,FilesMoveFile,medium,0,0,1,88.3,20,113578,33280,764,0.08578,0,20
+Open-AutoGLM,run1,MarkorChangeNoteContent,medium,1,1,1,58.7,11,59917,10624,504,0.05234,0,12
+Open-AutoGLM,run1,MarkorCreateNoteFromClipboard,medium,1,1,1,51.2,11,59608,12288,476,0.05031,0,14
+Open-AutoGLM,run1,RecipeAddMultipleRecipes,medium,0,0,1,380.4,60,430228,208000,2345,0.24435,0,60
+Open-AutoGLM,run1,RecipeDeleteDuplicateRecipes2,medium,0,1,0,52.3,11,59679,12544,528,0.0504,0,24
+Open-AutoGLM,run1,SimpleSmsResend,medium,0,1,0,9.5,2,10209,0,53,0.01047,0,12
+Open-AutoGLM,run1,SimpleSmsSendReceivedAddress,medium,0,1,0,45.6,10,53637,8448,396,0.04759,0,18
+Open-AutoGLM,run1,BrowserMultiply,hard,1,1,1,96.5,21,120234,35200,824,0.09091,0,22
+Open-AutoGLM,run1,MarkorTranscribeVideo,hard,0,0,0,157.0,20,115305,34176,769,0.08668,0,20
+Open-AutoGLM,run1,RecipeAddMultipleRecipesFromMarkor,hard,0,1,0,86.1,17,94797,27520,668,0.07199,0,60
+Open-AutoGLM,run1,SimpleCalendarAddOneEvent,hard,1,1,1,221.1,32,196686,66688,1365,0.14016,0,34
+Open-AutoGLM,run1,SportsTrackerTotalDistanceForCategoryOverInterval,hard,1,1,1,42.2,9,48097,10112,350,0.04024,0,20
+Mobilerun,run1,ClockStopWatchRunning,easy,1,1,1,109.7,5,11971,0,784,0.01589,0,10
+Mobilerun,run1,ClockTimerEntry,easy,1,1,1,41.1,5,13311,0,1051,0.01857,0,10
+Mobilerun,run1,MarkorDeleteAllNotes,easy,1,1,1,63.1,8,23191,0,1584,0.03111,0,14
+Mobilerun,run1,NotesRecipeIngredientCount,easy,1,1,1,71.3,9,28052,0,1789,0.037,0,10
+Mobilerun,run1,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,65.5,10,33288,0,1430,0.04044,0,20
+Mobilerun,run1,SimpleCalendarAnyEventsOnDate,easy,1,1,1,83.9,9,44648,0,2533,0.05731,0,10
+Mobilerun,run1,SimpleCalendarDeleteEvents,easy,0,0,1,151.1,15,84887,0,3033,0.10005,0,14
+Mobilerun,run1,SimpleCalendarEventsInTimeRange,easy,1,1,1,33.0,4,13505,0,743,0.01722,0,10
+Mobilerun,run1,SimpleCalendarFirstEventAfterStartTime,easy,0,1,0,36.7,4,13451,0,971,0.01831,0,10
+Mobilerun,run1,SimpleCalendarNextEvent,easy,0,1,0,24.4,3,7270,0,496,0.00975,0,10
+Mobilerun,run1,SimpleDrawProCreateDrawing,easy,1,1,1,96.1,9,29480,0,2153,0.04025,0,18
+Mobilerun,run1,SimpleSmsSendClipboardContent,easy,1,1,1,172.4,15,47754,2944,3314,0.06153,1,12
+Mobilerun,run1,SystemBluetoothTurnOffVerify,easy,1,1,1,133.2,6,22681,0,2314,0.03425,1,10
+Mobilerun,run1,SystemBrightnessMaxVerify,easy,0,1,0,42.4,6,21570,0,753,0.02533,0,10
+Mobilerun,run1,SystemWifiTurnOffVerify,easy,1,1,1,67.7,9,30929,0,1975,0.0408,1,10
+Mobilerun,run1,TasksDueOnDate,easy,1,1,1,36.6,4,13271,0,800,0.01727,0,10
+Mobilerun,run1,CameraTakeVideo,medium,0,0,0,149.9,11,32501,3712,1982,0.03888,0,10
+Mobilerun,run1,ExpenseDeleteDuplicates2,medium,0,0,0,90.4,15,81631,0,2168,0.09247,1,18
+Mobilerun,run1,FilesMoveFile,medium,1,1,1,184.8,21,111754,0,5291,0.13821,0,20
+Mobilerun,run1,MarkorChangeNoteContent,medium,1,1,1,147.4,10,34545,0,1880,0.04394,0,12
+Mobilerun,run1,MarkorCreateNoteFromClipboard,medium,0,1,0,80.9,11,37009,0,1792,0.04597,0,14
+Mobilerun,run1,RecipeAddMultipleRecipes,medium,1,1,1,348.6,41,275555,0,9881,0.32496,0,60
+Mobilerun,run1,RecipeDeleteDuplicateRecipes2,medium,1,1,1,160.0,21,111613,0,4352,0.13337,0,24
+Mobilerun,run1,SimpleSmsResend,medium,1,1,1,58.3,7,21455,0,1518,0.02905,0,12
+Mobilerun,run1,SimpleSmsSendReceivedAddress,medium,1,1,1,63.0,8,23698,0,1609,0.03174,0,18
+Mobilerun,run1,BrowserMultiply,hard,0,0,0,261.9,20,93866,1536,3049,0.10765,0,22
+Mika,run1,ClockStopWatchRunning,easy,0,1,0,28.9,9,105081,82560,239,0.02784,0,10
+Mika,run1,ClockTimerEntry,easy,0,1,0,37.3,10,106764,89856,419,0.0235,0,10
+Mika,run1,MarkorDeleteAllNotes,easy,1,1,1,46.2,11,139387,118528,443,0.029,0,14
+Mika,run1,NotesRecipeIngredientCount,easy,1,1,1,33.1,10,116628,91648,419,0.03166,0,10
+Mika,run1,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,56.3,14,230556,203392,442,0.03954,0,20
+Mika,run1,SimpleCalendarAnyEventsOnDate,easy,1,1,1,33.1,10,110792,90496,301,0.02633,0,10
+Mika,run1,SimpleCalendarDeleteEvents,easy,1,1,1,76.0,14,237361,195072,636,0.05522,0,14
+Mika,run1,SimpleCalendarEventsInTimeRange,easy,1,1,1,26.6,11,110615,94720,676,0.02401,0,10
+Mika,run1,SimpleCalendarFirstEventAfterStartTime,easy,0,1,0,31.3,11,139401,117120,387,0.03007,0,10
+Mika,run1,SimpleCalendarNextEvent,easy,1,1,1,18.2,8,52744,44416,208,0.01159,0,10
+Mika,run1,SimpleDrawProCreateDrawing,easy,1,1,1,86.4,22,474192,426624,937,0.07358,0,18
+Mika,run1,SimpleSmsSendClipboardContent,easy,0,1,0,61.0,15,235542,211200,605,0.03793,0,12
+Mika,run1,SystemBluetoothTurnOffVerify,easy,1,1,1,29.3,11,110487,90880,617,0.02724,0,10
+Mika,run1,SystemBrightnessMaxVerify,easy,1,1,1,67.1,16,262452,233472,450,0.0429,0,10
+Mika,run1,SystemWifiTurnOffVerify,easy,1,1,1,28.9,11,110587,93696,635,0.02475,0,10
+Mika,run1,TasksDueOnDate,easy,1,1,1,37.5,13,212560,171776,456,0.05165,0,10
+Mika,run1,CameraTakeVideo,medium,1,1,1,125.2,14,213142,194176,390,0.03062,0,10
+Mika,run1,ExpenseDeleteDuplicates2,medium,0,0,0,94.6,21,439494,357504,1264,0.10619,0,18
+Mika,run1,FilesMoveFile,medium,0,0,1,151.3,30,787091,635264,1300,0.19009,0,20
+Mika,run1,MarkorChangeNoteContent,medium,1,1,1,87.7,15,260502,217216,688,0.05759,0,12
+Mika,run1,MarkorCreateNoteFromClipboard,medium,1,1,1,81.0,17,301170,247936,1149,0.07138,0,14
+Mika,run1,RecipeAddMultipleRecipes,medium,1,1,1,191.0,16,276633,232704,1628,0.0637,0,60
+Mika,run1,RecipeDeleteDuplicateRecipes2,medium,0,0,0,88.5,24,520111,448640,1435,0.10108,0,24
+Mika,run1,SimpleSmsResend,medium,1,1,1,41.3,13,178609,143744,474,0.04442,0,12
+Mika,run1,SimpleSmsSendReceivedAddress,medium,0,1,0,59.9,15,241422,134144,550,0.11674,0,18
+Mika,run1,BrowserMultiply,hard,0,0,0,127.1,30,719710,626432,1203,0.13061,0,22
+Mika,run1,MarkorTranscribeVideo,hard,0,0,0,133.2,25,548526,416384,1375,0.15984,0,20
+Mika,run1,RecipeAddMultipleRecipesFromMarkor,hard,1,1,1,305.2,41,1177105,996736,2353,0.24197,0,60
+Mika,run1,SimpleCalendarAddOneEvent,hard,1,1,1,101.1,22,469636,363776,1541,0.13175,0,34
+Mika,run1,SportsTrackerTotalDistanceForCategoryOverInterval,hard,1,1,1,72.8,16,265553,235648,1168,0.04753,0,20
+Midscene,run1,ClockStopWatchRunning,easy,1,1,1,69.8,7,85493,33792,571,0.05625,0,10
+Midscene,run1,ClockTimerEntry,easy,1,1,1,27.0,5,60043,42240,435,0.02209,0,10
+Midscene,run1,MarkorDeleteAllNotes,easy,1,1,1,68.1,13,163714,101376,1093,0.07287,0,14
+Midscene,run1,NotesRecipeIngredientCount,easy,1,1,1,38.0,8,97763,67584,576,0.03644,0,10
+Midscene,run1,RecipeDeleteSingleWithRecipeWithNoise,easy,1,1,1,40.5,9,110224,76032,683,0.04141,0,20
+Midscene,run1,SimpleCalendarAnyEventsOnDate,easy,1,1,1,28.4,6,72965,50688,434,0.02698,0,10
+Midscene,run1,SimpleCalendarDeleteEvents,easy,0,0,0,117.8,15,192637,126720,1305,0.07878,0,14
+Midscene,run1,SimpleCalendarEventsInTimeRange,easy,1,1,1,27.5,6,73038,50688,451,0.02714,0,10
+Midscene,run1,SimpleCalendarFirstEventAfterStartTime,easy,0,1,0,32.5,7,85781,59136,558,0.03239,0,10
+Midscene,run1,SimpleCalendarNextEvent,easy,1,1,1,30.4,6,72945,50688,445,0.02702,0,10
+Midscene,run1,SimpleDrawProCreateDrawing,easy,1,1,1,117.6,16,208826,126720,1503,0.09596,0,18
+Midscene,run1,SimpleSmsSendClipboardContent,easy,1,1,1,67.9,10,123394,84480,805,0.04716,0,12
+Midscene,run1,SystemBluetoothTurnOffVerify,easy,1,1,1,12.2,2,23519,16896,113,0.00803,0,10
+Midscene,run1,SystemBrightnessMaxVerify,easy,1,1,1,10.5,2,23529,16896,146,0.00821,0,10
+Midscene,run1,SystemWifiTurnOffVerify,easy,1,1,1,11.1,2,23501,16896,128,0.00809,0,10
+Midscene,run1,TasksDueOnDate,easy,1,1,1,26.0,5,60330,42240,374,0.02207,0,10
+Midscene,run1,CameraTakeVideo,medium,1,1,1,35.1,7,85104,59136,552,0.03168,0,10
+Midscene,run1,ExpenseDeleteDuplicates2,medium,0,0,0,4.9,1,11710,8448,81,0.00409,0,18
+Midscene,run1,FilesMoveFile,medium,1,1,1,12.8,2,23807,16896,251,0.00901,0,20
+Midscene,run1,MarkorChangeNoteContent,medium,0,0,1,67.6,13,164708,109824,1132,0.06604,0,12
+Midscene,run1,MarkorCreateNoteFromClipboard,medium,0,0,0,75.7,15,191412,118272,1258,0.08534,0,14
+Midscene,run1,RecipeAddMultipleRecipes,medium,0,1,0,348.6,50,707062,413952,4505,0.33633,0,60
+Midscene,run1,RecipeDeleteDuplicateRecipes2,medium,0,0,0,131.0,25,340052,211200,2265,0.15074,0,24
+Midscene,run1,SimpleSmsResend,medium,0,0,0,15.5,3,35559,25344,300,0.01298,0,12
+Midscene,run1,SimpleSmsSendReceivedAddress,medium,0,1,0,51.8,10,123730,84480,811,0.04753,0,18
+Midscene,run1,BrowserMultiply,hard,0,0,0,124.4,23,309047,194304,2034,0.13463,0,22
+Midscene,run1,MarkorTranscribeVideo,hard,0,0,0,109.3,21,281709,177408,1979,0.12307,0,20
+Midscene,run1,RecipeAddMultipleRecipesFromMarkor,hard,0,0,0,390.6,61,873827,515328,5725,0.41289,0,60
+Midscene,run1,SimpleCalendarAddOneEvent,hard,1,1,1,129.5,22,298122,177408,2214,0.14065,0,34

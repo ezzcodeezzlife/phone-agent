@@ -128,6 +128,10 @@ adb pull /sdcard/Android/data/dev.phoneagent/files/dumps/
 
 Every run writes `files/runs/<time>-<mode>/` with `step-NN.jpg`, `step-NN-tree.txt`, `log.txt` and `summary.json` (screenshots and trees are kept for the newest 20 runs). Selected runs are in [`docs/test-runs/`](docs/test-runs/).
 
+## Benchmark
+
+[AndroidWorld comparison](docs/benchmark/README.md) with Open-AutoGLM, Mobilerun, Mika and Midscene: same model for all, 26 common tasks, Phone Agent 0.1.6 solved 21 (the next best 18) with the fewest tokens. The sample is small, so read the notes there.
+
 ## Test results
 
 See [`docs/RESULTS.md`](docs/RESULTS.md).

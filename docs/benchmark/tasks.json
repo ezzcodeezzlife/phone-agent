@@ -1,0 +1,122 @@
+[
+ {
+  "task": "ClockStopWatchRunning",
+  "difficulty": "easy"
+ },
+ {
+  "task": "ClockTimerEntry",
+  "difficulty": "easy"
+ },
+ {
+  "task": "MarkorDeleteAllNotes",
+  "difficulty": "easy"
+ },
+ {
+  "task": "NotesRecipeIngredientCount",
+  "difficulty": "easy"
+ },
+ {
+  "task": "RecipeDeleteSingleWithRecipeWithNoise",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleCalendarAnyEventsOnDate",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleCalendarDeleteEvents",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleCalendarEventsInTimeRange",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleCalendarFirstEventAfterStartTime",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleCalendarNextEvent",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleDrawProCreateDrawing",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SimpleSmsSendClipboardContent",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SystemBluetoothTurnOffVerify",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SystemBrightnessMaxVerify",
+  "difficulty": "easy"
+ },
+ {
+  "task": "SystemWifiTurnOffVerify",
+  "difficulty": "easy"
+ },
+ {
+  "task": "TasksDueOnDate",
+  "difficulty": "easy"
+ },
+ {
+  "task": "CameraTakeVideo",
+  "difficulty": "medium"
+ },
+ {
+  "task": "ExpenseDeleteDuplicates2",
+  "difficulty": "medium"
+ },
+ {
+  "task": "FilesMoveFile",
+  "difficulty": "medium"
+ },
+ {
+  "task": "MarkorChangeNoteContent",
+  "difficulty": "medium"
+ },
+ {
+  "task": "MarkorCreateNoteFromClipboard",
+  "difficulty": "medium"
+ },
+ {
+  "task": "RecipeAddMultipleRecipes",
+  "difficulty": "medium"
+ },
+ {
+  "task": "RecipeDeleteDuplicateRecipes2",
+  "difficulty": "medium"
+ },
+ {
+  "task": "SimpleSmsResend",
+  "difficulty": "medium"
+ },
+ {
+  "task": "SimpleSmsSendReceivedAddress",
+  "difficulty": "medium"
+ },
+ {
+  "task": "BrowserMultiply",
+  "difficulty": "hard"
+ },
+ {
+  "task": "MarkorTranscribeVideo",
+  "difficulty": "hard"
+ },
+ {
+  "task": "RecipeAddMultipleRecipesFromMarkor",
+  "difficulty": "hard"
+ },
+ {
+  "task": "SimpleCalendarAddOneEvent",
+  "difficulty": "hard"
+ },
+ {
+  "task": "SportsTrackerTotalDistanceForCategoryOverInterval",
+  "difficulty": "hard"
+ }
+]
