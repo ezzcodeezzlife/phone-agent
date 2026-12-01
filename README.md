@@ -1,11 +1,24 @@
-# Phone Agent (prototype)
+# Phone Agent
+
+[![Phone Agent sets an alarm, adds a contact and sends a text after asking, shown at 4× speed](docs/media/demo.gif)](docs/media/demo.mp4)
 
 An Android app where an AI agent operates the phone: it reads the screen, then taps, swipes and types in any app to finish a task.
 AI requests run on the user's **ChatGPT plan** through OpenAI's *Sign in with ChatGPT*, so no API key is needed.
 
-Status: prototype, tested on the emulator (Pixel 9, Android 15) and a Xiaomi phone.
+Tested on the emulator (Pixel 9, Android 15) and a Xiaomi phone. The video shows version 0.1.6 on an Android 13 emulator at 4× speed; the run took 63 s, including the wait for the OK before sending.
 
 **Download:** [phone-agent.apk (latest build)](https://github.com/ezzcodeezzlife/phone-agent/releases/latest/download/phone-agent.apk). Android 11 or newer. Every push to `main` builds a new signed APK through GitHub Actions ([all releases](https://github.com/ezzcodeezzlife/phone-agent/releases)).
+
+## Benchmark
+
+<a href="docs/benchmark/README.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/benchmark/chart-dark.svg">
+    <img alt="AndroidWorld, 26 tasks with the same model: Phone Agent solved 21 (median 34 s, 33k tokens per task), Open-AutoGLM 18 (45 s, 61k), Mobilerun 18 (76 s, 51k), Mika 17 (58 s, 258k), Midscene 16 (37 s, 134k)" src="docs/benchmark/chart-light.svg">
+  </picture>
+</a>
+
+[AndroidWorld comparison](docs/benchmark/README.md) with Open-AutoGLM, Mobilerun, Mika and Midscene: same model for all, 26 common tasks, Phone Agent 0.1.6 solved 21 (the next best 18) with the fewest tokens. The sample is small, so read the notes there.
 
 ## Setup for users
 
@@ -127,10 +140,6 @@ adb pull /sdcard/Android/data/dev.phoneagent/files/dumps/
 ```
 
 Every run writes `files/runs/<time>-<mode>/` with `step-NN.jpg`, `step-NN-tree.txt`, `log.txt` and `summary.json` (screenshots and trees are kept for the newest 20 runs). Selected runs are in [`docs/test-runs/`](docs/test-runs/).
-
-## Benchmark
-
-[AndroidWorld comparison](docs/benchmark/README.md) with Open-AutoGLM, Mobilerun, Mika and Midscene: same model for all, 26 common tasks, Phone Agent 0.1.6 solved 21 (the next best 18) with the fewest tokens. The sample is small, so read the notes there.
 
 ## Test results
 

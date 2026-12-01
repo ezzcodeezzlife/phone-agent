@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 366" width="840" height="366" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">AndroidWorld comparison: tasks solved, time and tokens per task</title>
+<desc id="d">Phone Agent: 21 of 26 solved, median 34 s, 33k tokens per task; Open-AutoGLM: 18 of 26 solved, median 45 s, 61k tokens per task; Mobilerun: 18 of 26 solved, median 76 s, 51k tokens per task; Mika: 17 of 26 solved, median 58 s, 258k tokens per task; Midscene: 16 of 26 solved, median 37 s, 134k tokens per task</desc>
+<rect width="840" height="366" fill="#0d1117"/>
+<text x="0" y="22" font-size="18" font-weight="600" fill="#f0f6fc">AndroidWorld: 26 tasks, same model for every agent</text>
+<text x="0" y="46" font-size="14" fill="#9198a1">gpt-6.1-terra, low effort. Phone Agent 0.1.6, 2026-11-29.</text>
+<text x="136" y="84" font-size="14" font-weight="600" fill="#f0f6fc">Tasks solved, of 26</text>
+<text x="136" y="102" font-size="13" fill="#9198a1">more is better</text>
+<path d="M135.5 112v210" stroke="#3d444d"/>
+<path d="M136 123.0h149.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-149.5z" fill="#9085e9"/>
+<path d="M253.8 133.0H308.9M253.8 129.0v8M308.9 129.0v8" stroke="#dcd8ff" stroke-width="1.5" fill="none"/>
+<text x="146" y="138.0" font-size="14" font-weight="600" fill="#0d1117">21</text>
+<path d="M136 165.0h127.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-127.5z" fill="#565d67"/>
+<path d="M231.0 175.0H293.7M231.0 171.0v8M293.7 171.0v8" stroke="#9198a1" stroke-width="1.5" fill="none"/>
+<text x="146" y="180.0" font-size="14" font-weight="600" fill="#f0f6fc">18</text>
+<path d="M136 207.0h127.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-127.5z" fill="#565d67"/>
+<path d="M231.0 217.0H293.7M231.0 213.0v8M293.7 213.0v8" stroke="#9198a1" stroke-width="1.5" fill="none"/>
+<text x="146" y="222.0" font-size="14" font-weight="600" fill="#f0f6fc">18</text>
+<path d="M136 249.0h120.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-120.2z" fill="#565d67"/>
+<path d="M223.4 259.0H289.9M223.4 255.0v8M289.9 255.0v8" stroke="#9198a1" stroke-width="1.5" fill="none"/>
+<text x="146" y="264.0" font-size="14" font-weight="600" fill="#f0f6fc">17</text>
+<path d="M136 291.0h112.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-112.9z" fill="#565d67"/>
+<path d="M217.7 301.0H284.2M217.7 297.0v8M284.2 297.0v8" stroke="#9198a1" stroke-width="1.5" fill="none"/>
+<text x="146" y="306.0" font-size="14" font-weight="600" fill="#f0f6fc">16</text>
+<text x="370" y="84" font-size="14" font-weight="600" fill="#f0f6fc">Median time per task</text>
+<text x="370" y="102" font-size="13" fill="#9198a1">less is better</text>
+<path d="M369.5 112v210" stroke="#3d444d"/>
+<path d="M370 123.0h60.4a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-60.4z" fill="#9085e9"/>
+<text x="442.4" y="138.0" font-size="14" font-weight="600" fill="#f0f6fc">34 s</text>
+<path d="M370 165.0h81.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-81.3z" fill="#565d67"/>
+<text x="463.3" y="180.0" font-size="14" font-weight="400" fill="#f0f6fc">45 s</text>
+<path d="M370 207.0h140.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-140.0z" fill="#565d67"/>
+<text x="522.0" y="222.0" font-size="14" font-weight="400" fill="#f0f6fc">76 s</text>
+<path d="M370 249.0h105.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-105.9z" fill="#565d67"/>
+<text x="487.9" y="264.0" font-size="14" font-weight="400" fill="#f0f6fc">58 s</text>
+<path d="M370 291.0h66.1a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-66.1z" fill="#565d67"/>
+<text x="448.1" y="306.0" font-size="14" font-weight="400" fill="#f0f6fc">37 s</text>
+<text x="604" y="84" font-size="14" font-weight="600" fill="#f0f6fc">Tokens per task</text>
+<text x="604" y="102" font-size="13" fill="#9198a1">less is better</text>
+<path d="M603.5 112v210" stroke="#3d444d"/>
+<path d="M604 123.0h14.4a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-14.4z" fill="#9085e9"/>
+<text x="630.4" y="138.0" font-size="14" font-weight="600" fill="#f0f6fc">33k</text>
+<path d="M604 165.0h30.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-30.0z" fill="#565d67"/>
+<text x="646.0" y="180.0" font-size="14" font-weight="400" fill="#f0f6fc">61k</text>
+<path d="M604 207.0h24.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-24.5z" fill="#565d67"/>
+<text x="640.5" y="222.0" font-size="14" font-weight="400" fill="#f0f6fc">51k</text>
+<path d="M604 249.0h140.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-140.0z" fill="#565d67"/>
+<text x="756.0" y="264.0" font-size="14" font-weight="400" fill="#f0f6fc">258k</text>
+<path d="M604 291.0h70.8a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-70.8z" fill="#565d67"/>
+<text x="686.8" y="306.0" font-size="14" font-weight="400" fill="#f0f6fc">134k</text>
+<text x="122" y="138.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">Phone Agent</text>
+<text x="122" y="180.0" font-size="14" font-weight="400" text-anchor="end" fill="#f0f6fc">Open-AutoGLM</text>
+<text x="122" y="222.0" font-size="14" font-weight="400" text-anchor="end" fill="#f0f6fc">Mobilerun</text>
+<text x="122" y="264.0" font-size="14" font-weight="400" text-anchor="end" fill="#f0f6fc">Mika</text>
+<text x="122" y="306.0" font-size="14" font-weight="400" text-anchor="end" fill="#f0f6fc">Midscene</text>
+<text x="0" y="356" font-size="13" fill="#9198a1">Lines: 95 % interval. They overlap, so the order of solved tasks is not statistically certain. One run per task.</text></svg>
