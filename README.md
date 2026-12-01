@@ -1,6 +1,6 @@
 # Phone Agent
 
-[![Phone Agent sets an alarm, adds a contact and sends a text after asking, shown at 4× speed](docs/media/demo.gif)](docs/media/demo.mp4)
+![Phone Agent sets an alarm, adds a contact and sends a text after asking, shown at 4× speed](docs/media/demo.gif)
 
 An Android app where an AI agent operates the phone: it reads the screen, then taps, swipes and types in any app to finish a task.
 AI requests run on the user's **ChatGPT plan** through OpenAI's *Sign in with ChatGPT*, so no API key is needed.
